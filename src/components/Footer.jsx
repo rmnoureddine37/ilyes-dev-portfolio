@@ -1,15 +1,27 @@
 import { siteConfig } from '../data/projects.js'
+import { useReveal } from '../hooks/useReveal.js'
 
 export default function Footer() {
+  const year = new Date().getFullYear()
+  const ref = useReveal()
+
   return (
-    <footer className="relative border-t border-hairline px-4 py-10 sm:px-6">
+    <footer className="relative overflow-hidden border-t border-hairline px-4 py-10 sm:px-6">
       <div
-        className="pointer-events-none absolute right-4 bottom-0 h-24 w-32 dot-grid dot-grid-corner-bl opacity-50"
+        className="pointer-events-none absolute inset-0 dot-grid opacity-30"
         aria-hidden="true"
       />
-      <div className="relative mx-auto flex max-w-6xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-mono text-sm text-white">{siteConfig.handle}</p>
-        <p className="font-mono text-xs text-muted">
+      <div
+        ref={ref}
+        className="reveal relative mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <p className="text-sm tracking-tight text-white">{siteConfig.handle}</p>
+          <p className="mt-1 text-[11px] text-muted">
+            © {year} · exit code 0
+          </p>
+        </div>
+        <p className="text-xs tracking-wide text-muted">
           Web platforms · AI automation · Algeria
         </p>
       </div>

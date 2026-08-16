@@ -1,31 +1,47 @@
 export const siteConfig = {
   handle: '@ilyes_dev',
-  whatsappUrl: 'https://wa.me/PHONE_PLACEHOLDER',
+  brand: 'ilyes_dev',
+  whatsappUrl: `https://wa.me/213542981434?text=${encodeURIComponent(
+    "Hi Ilyes — I saw your portfolio and I'd like to talk about a project.",
+  )}`,
   hero: {
-    headline: 'Systems that confirm, automate, and',
-    headlineAccent: "don't break",
-    headlineRest: '— for real businesses.',
-    subheadline:
-      'Web platforms and AI automation for Algerian businesses that need systems that actually run.',
+    eyebrow: 'WEB DEVELOPMENT + AI AUTOMATION',
+    status: 'Available for new projects',
+    headline: 'Reliable web and AI systems.',
+    headlineAccent: 'Reliable',
+    subheadline: 'Turning ideas into systems that actually run.',
+    subheadlineMore:
+      'Web platforms, custom tools, and AI automation built around real business workflows — designed to make complex operations simpler, faster, and easier to manage.',
+    primaryCta: 'See the work',
+    secondaryCta: 'Get in touch',
+    ctaCaption: 'Based in Algeria \u00B7 independent, production-focused',
   },
   processSteps: [
     {
       id: 'discovery',
+      file: '01_discovery.sh',
+      command: './discover.sh',
       label: 'Discovery',
       description: 'Map the workflow, constraints, and success criteria.',
     },
     {
       id: 'build',
+      file: '02_build.sh',
+      command: './build.sh --core',
       label: 'Build',
       description: 'Ship the core path first — clean, testable, durable.',
     },
     {
       id: 'launch',
+      file: '03_launch.sh',
+      command: './deploy.sh --prod',
       label: 'Launch',
       description: 'Deploy, verify edge cases, and hand over the controls.',
     },
     {
       id: 'support',
+      file: '04_support.sh',
+      command: './monitor.sh',
       label: 'Support',
       description: 'Monitor, iterate, and keep the system stable.',
     },
@@ -52,145 +68,169 @@ export const projects = [
     type: 'devweb',
     slug: 'ordershub',
     title: 'OrdersHub',
-    oneLiner: 'Placeholder one-line description for an order management platform.',
-    images: ['/images/ordershub-1.png', '/images/ordershub-2.png'],
+    fileLabel: 'ordershub.case',
+    oneLiner:
+      'Confirm sheet orders, dispatch them to delivery, and track them with the delivery company.',
+    cardImage: '/images/cards/ordershub.svg',
+    images: [
+      '/images/ordershub-1.png',
+      '/images/ordershub-3.png',
+      '/images/ordershub-2.png',
+      '/images/ordershub-4.png',
+    ],
     problem:
-      'Placeholder problem text. The client needed a reliable way to track orders across channels without spreadsheet chaos. Manual updates were slow and error-prone.',
+      'Orders arrived in spreadsheets with no reliable confirmation step. Dispatching to the delivery company was messy, and tracking shipments meant chasing status outside the same workflow. Ops had no single place to confirm, send, and follow an order through delivery.',
     solution:
-      'Placeholder solution text. Built a focused web platform with clear order states, role-aware views, and a clean ops dashboard. Designed for daily use, not demos.',
-    techStack: ['React', 'Node.js', 'Express', 'SQL'],
-    liveLink: 'https://placeholder-link.com',
+      'OrdersHub ingests orders from the sheet, runs a confirmation workflow, then hands confirmed orders to the delivery partner. The platform keeps dispatch and tracking in one place so the team can see each order from intake through delivery.',
+    techStack: ['React', 'Node.js', 'Express.js', 'MySQL'],
   },
   {
     type: 'devweb',
     slug: 'eduweb',
     title: 'EduWeb',
-    oneLiner: 'Placeholder one-line description for an education web platform.',
-    images: ['/images/eduweb-1.png', '/images/eduweb-2.png'],
+    fileLabel: 'eduweb.case',
+    oneLiner:
+      'University platform for organized resources, online tests, and admin-managed teaching.',
+    cardImage: '/images/cards/eduweb.svg',
+    images: [
+      '/images/eduweb-1.png',
+      '/images/eduweb-2.png',
+      '/images/eduweb-3.png',
+      '/images/eduweb-4.png',
+      '/images/eduweb-5.png',
+    ],
     problem:
-      'Placeholder problem text. Course and student information lived in disconnected tools. Staff spent hours reconciling data instead of teaching.',
+      'At an Algerian university, teaching resources were scattered and creating online tests was slow and poorly structured. Admin had weak control over how the platform was run, and students had to work around friction in search, access, and assessment.',
     solution:
-      'Placeholder solution text. Delivered a structured web app for content, enrollment, and progress tracking. Simple UX, durable data model, room to grow.',
-    techStack: ['React', 'Tailwind', 'Node.js', 'Supabase'],
-    liveLink: 'https://placeholder-link.com',
+      'EduWeb organizes resource search and creation alongside online tests in one platform for teachers. An admin dashboard keeps the system well managed, and the student experience is simpler: find materials, take tests, and stay oriented without extra tools.',
+    techStack: ['React', 'Node.js', 'Express.js', 'MySQL'],
   },
   {
     type: 'devweb',
     slug: 'alma',
     title: 'ALMA',
-    oneLiner: 'Placeholder one-line description for a business operations site.',
-    images: ['/images/alma-1.png', '/images/alma-2.png'],
+    fileLabel: 'alma.case',
+    oneLiner:
+      'Streetwear e-commerce with a premium storefront and a full owner dashboard.',
+    cardImage: '/images/cards/alma.svg',
+    images: [
+      '/images/alma-1.png',
+      '/images/alma-2.png',
+      '/images/alma-3.png',
+      '/images/alma-4.png',
+      '/images/alma-5.png',
+    ],
     problem:
-      'Placeholder problem text. The brand needed a fast, credible web presence that matched operations on the ground. Existing pages felt dated and hard to update.',
+      'The streetwear brand needed a store that looked premium, not a generic catalog. The owner also needed a complete dashboard to run catalog, orders, and day-to-day operations — not a storefront with no back office.',
     solution:
-      'Placeholder solution text. Designed and built a polished marketing + intake site with clear CTAs and a maintainable content structure.',
-    techStack: ['React', 'Tailwind', 'JavaScript'],
-    liveLink: 'https://placeholder-link.com',
+      'ALMA is a streetwear e-commerce site with a strong UI/UX on the storefront. A complete owner dashboard sits behind it so the brand can manage the shop without leaving the same system.',
+    techStack: ['React', 'Node.js', 'Express.js', 'MySQL'],
   },
   {
     type: 'automation',
     slug: 'keyflow',
     title: 'KeyFlow',
-    oneLiner: 'Placeholder one-line description for a key delivery automation.',
+    fileLabel: 'keyflow.flow',
+    oneLiner:
+      '24/7 AI agent for a résidence immobilière: social leads, scoring, and classification.',
+    cardImage: '/images/cards/keyflow.svg',
     problem:
-      'Placeholder problem text. Manual key and access handoffs created delays and missed confirmations. The team needed a repeatable flow with clear status.',
+      'Leads from social media for a real-estate résidence sat unanswered after hours. They were not scored, not classified, and not collected in one place the sales team could work from.',
     solution:
-      'Placeholder solution text. Automated intake, confirmation, and delivery notifications with audit-friendly logs and human fallbacks when needed.',
+      'KeyFlow is an AI agent linked to the résidence’s social channels around the clock. It answers from a knowledge base, scores each lead, and classifies them into a sheet and a web dashboard.',
     workflows: [
       {
-        name: 'Intake & validation flow',
+        name: 'Meta lead',
         screenshot: '/images/keyflow-wf1.png',
       },
       {
-        name: 'Key assignment flow',
+        name: 'Knowledge Engine - Ingest Document',
         screenshot: '/images/keyflow-wf2.png',
       },
       {
-        name: 'Delivery notification flow',
+        name: 'Knowledge Engine - Embed Chunks',
         screenshot: '/images/keyflow-wf3.png',
       },
     ],
     results: [
       {
-        label: 'WhatsApp conversation',
+        label: 'Instagram result',
         screenshot: '/images/keyflow-result1.png',
       },
       {
-        label: 'Sheet/data result',
+        label: 'Instagram result',
         screenshot: '/images/keyflow-result2.png',
       },
     ],
-    techStack: ['n8n', 'WhatsApp API', 'Google Sheets', 'Supabase'],
+    techStack: ['n8n', 'PostgreSQL'],
   },
   {
     type: 'automation',
     slug: 'confirmflow',
     title: 'ConfirmFlow',
-    oneLiner: 'Placeholder one-line description for order confirmation automation.',
+    fileLabel: 'confirmflow.flow',
+    oneLiner:
+      'E-commerce AI that answers social leads from a knowledge base and confirms orders on WhatsApp.',
+    cardImage: '/images/cards/confirmflow.svg',
     problem:
-      'Placeholder problem text. Order confirmations were slow, inconsistent, and easy to miss after hours. Ops needed confirmation without babysitting the inbox.',
+      'The store was connected to social channels, but lead replies and WhatsApp order confirmation were done by hand. Response quality varied, and confirmation lagged once orders came in.',
     solution:
-      'Placeholder solution text. Built an AI-assisted WhatsApp confirmation system with reply handling, follow-ups, and structured logging into sheets/DB.',
+      'ConfirmFlow answers incoming social leads using a knowledge base. When orders enter the system, it confirms them on WhatsApp so the team is not chasing every conversation by hand.',
     workflows: [
       {
-        name: 'Order confirmation flow',
+        name: 'W1 — AI Commerce Engine (Brain)',
         screenshot: '/images/confirmflow-wf1.png',
       },
       {
-        name: 'Reply handling flow',
+        name: 'W2 — Order Automation Engine',
         screenshot: '/images/confirmflow-wf2.png',
       },
       {
-        name: 'Follow-up flow',
+        name: 'W3 — Knowledge Management Engine',
         screenshot: '/images/confirmflow-wf3.png',
       },
     ],
     results: [
       {
-        label: 'WhatsApp conversation',
+        label: 'WhatsApp',
         screenshot: '/images/confirmflow-result1.png',
       },
       {
-        label: 'Sheet/data result',
+        label: 'WhatsApp',
         screenshot: '/images/confirmflow-result2.png',
       },
     ],
-    techStack: ['n8n', 'WhatsApp API', 'OpenRouter', 'Supabase'],
+    techStack: ['n8n', 'PostgreSQL'],
   },
   {
     type: 'automation',
     slug: 'hookradar',
-    title: 'HookRadar',
-    oneLiner: 'Placeholder one-line description for lead capture automation.',
+    title: 'ContentScope',
+    fileLabel: 'contentscope.flow',
+    oneLiner:
+      'Instagram competitor scrape that lands hooks, CTAs, and engagement in an ordered sheet.',
+    cardImage: '/images/cards/hookradar.svg',
     problem:
-      'Placeholder problem text. Leads arrived from multiple sources and went cold before anyone replied. There was no single radar for hot intent.',
+      'Competitor research on Instagram was manual: hooks, CTAs, and engagement lived in notes or screenshots. There was no consistent, ordered view of what rivals posted and how it performed.',
     solution:
-      'Placeholder solution text. Wired webhooks, qualification rules, and instant alerts so the right person gets the lead while intent is still warm.',
+      'ContentScope is an AI agent that scrapes competitor Instagram accounts and writes the content into a structured sheet — hooks, CTAs, likes, comments, and related fields — ready to review without rebuilding the research each time.',
     workflows: [
       {
-        name: 'Lead capture flow',
-        screenshot: '/images/hookradar-wf1.png',
-      },
-      {
-        name: 'Qualification flow',
+        name: 'Profiles capture',
         screenshot: '/images/hookradar-wf2.png',
       },
       {
-        name: 'Alert & routing flow',
-        screenshot: '/images/hookradar-wf3.png',
+        name: 'Posts capture',
+        screenshot: '/images/hookradar-wf1.png',
       },
     ],
     results: [
       {
-        label: 'WhatsApp conversation',
+        label: 'Sheet result',
         screenshot: '/images/hookradar-result1.png',
       },
-      {
-        label: 'Sheet/data result',
-        screenshot: '/images/hookradar-result2.png',
-      },
     ],
-    techStack: ['n8n', 'Webhooks', 'WhatsApp API', 'Supabase'],
+    techStack: ['n8n', 'Apify'],
   },
 ]
 

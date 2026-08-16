@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="ContentScope webhook signal radar">
+  <defs>
+    <radialGradient id="hr-bg" cx="38%" cy="52%" r="70%">
+      <stop offset="0%" stop-color="#12284A"/>
+      <stop offset="70%" stop-color="#0A1B36"/>
+      <stop offset="100%" stop-color="#060F22"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#hr-bg)"/>
+
+  <!-- radar -->
+  <g transform="translate(300 300)">
+    <circle r="210" fill="none" stroke="#26406B" stroke-width="1"/>
+    <circle r="150" fill="none" stroke="#26406B" stroke-width="1"/>
+    <circle r="90" fill="none" stroke="#26406B" stroke-width="1"/>
+    <circle r="36" fill="none" stroke="#5DA9FF" stroke-width="1.5" opacity="0.7"/>
+    <line x1="-210" y1="0" x2="210" y2="0" stroke="#26406B" stroke-width="1"/>
+    <line x1="0" y1="-210" x2="0" y2="210" stroke="#26406B" stroke-width="1"/>
+    <path d="M0 0 L90 -156 A180 180 0 0 1 40 -206 Z" fill="#5DA9FF" opacity="0.12"/>
+    <path d="M0 0 L40 -206" stroke="#5DA9FF" stroke-width="2"/>
+    <circle r="8" fill="#5DA9FF"/>
+    <circle r="18" fill="none" stroke="#5DA9FF" opacity="0.4"/>
+    <!-- blips -->
+    <circle cx="72" cy="-48" r="6" fill="#4ADE80"/>
+    <circle cx="72" cy="-48" r="14" fill="none" stroke="#4ADE80" opacity="0.5"/>
+    <circle cx="-96" cy="40" r="5" fill="#9B8CFF"/>
+    <circle cx="120" cy="88" r="5" fill="#FFB020"/>
+    <circle cx="-40" cy="-120" r="4" fill="#5DA9FF"/>
+    <circle cx="160" cy="-20" r="4" fill="#9B8CFF"/>
+  </g>
+
+  <!-- incoming events panel -->
+  <rect x="560" y="48" width="360" height="504" rx="16" fill="#0F2547" stroke="#26406B"/>
+  <text x="584" y="88" fill="#5DA9FF" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">INCOMING SIGNALS</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif">
+    <rect x="584" y="112" width="312" height="88" rx="10" fill="#060F22" stroke="#4ADE80" stroke-opacity="0.55"/>
+    <circle cx="612" cy="156" r="8" fill="#4ADE80"/>
+    <text x="636" y="144" fill="#FFFFFF" font-size="14" font-weight="700">webhook.lead</text>
+    <text x="636" y="166" fill="#9FB0CC" font-size="12">form  /  hot intent</text>
+    <text x="868" y="156" text-anchor="end" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="11">now</text>
+
+    <rect x="584" y="216" width="312" height="88" rx="10" fill="#060F22" stroke="#5DA9FF" stroke-opacity="0.4"/>
+    <circle cx="612" cy="260" r="8" fill="#5DA9FF"/>
+    <text x="636" y="248" fill="#FFFFFF" font-size="14" font-weight="700">webhook.chat</text>
+    <text x="636" y="270" fill="#9FB0CC" font-size="12">whatsapp  /  inbound</text>
+    <text x="868" y="260" text-anchor="end" fill="#5DA9FF" font-family="ui-monospace, Consolas, monospace" font-size="11">12s</text>
+
+    <rect x="584" y="320" width="312" height="88" rx="10" fill="#060F22" stroke="#26406B"/>
+    <circle cx="612" cy="364" r="8" fill="#9B8CFF"/>
+    <text x="636" y="352" fill="#FFFFFF" font-size="14" font-weight="700">qualify.pass</text>
+    <text x="636" y="374" fill="#9FB0CC" font-size="12">score 86  /  route</text>
+    <text x="868" y="364" text-anchor="end" fill="#9B8CFF" font-family="ui-monospace, Consolas, monospace" font-size="11">41s</text>
+
+    <rect x="584" y="424" width="312" height="88" rx="10" fill="#060F22" stroke="#26406B"/>
+    <circle cx="612" cy="468" r="8" fill="#FFB020"/>
+    <text x="636" y="456" fill="#FFFFFF" font-size="14" font-weight="700">alert.ops</text>
+    <text x="636" y="478" fill="#9FB0CC" font-size="12">ping while warm</text>
+    <text x="868" y="468" text-anchor="end" fill="#FFB020" font-family="ui-monospace, Consolas, monospace" font-size="11">1m</text>
+  </g>
+
+  <text x="48" y="72" fill="#9FB0CC" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">CONTENTSCOPE</text>
+  <text x="48" y="108" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Live intent</text>
+</svg>

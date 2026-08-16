@@ -1,75 +1,44 @@
 import { siteConfig } from '../data/projects.js'
-
-const ICONS = {
-  discovery: (
-    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden="true">
-      <circle cx="11" cy="11" r="6" stroke="currentColor" strokeWidth="1.5" />
-      <path d="M16 16l4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  ),
-  build: (
-    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden="true">
-      <path
-        d="M4 17l6-6 3 3 7-7"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <path d="M14 7h6v6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  ),
-  launch: (
-    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden="true">
-      <path
-        d="M5 19c4-1 7-4 9-9 2-1 4-2 6-2-1 3-3 5-6 6-3 2-7 4-9 5z"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinejoin="round"
-      />
-      <path d="M9 15l-3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  ),
-  support: (
-    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden="true">
-      <path
-        d="M12 4v2M12 18v2M4 12h2M18 12h2M6.5 6.5l1.4 1.4M16.1 16.1l1.4 1.4M6.5 17.5l1.4-1.4M16.1 7.9l1.4-1.4"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-      <circle cx="12" cy="12" r="3" stroke="currentColor" strokeWidth="1.5" />
-    </svg>
-  ),
-}
+import { useReveal } from '../hooks/useReveal.js'
+import WindowFrame from './WindowFrame.jsx'
 
 export default function Process() {
+  const ref = useReveal({ stagger: true })
+
   return (
-    <section id="process" className="scroll-mt-20 px-4 py-20 sm:px-6 sm:py-24">
-      <div className="mx-auto max-w-6xl">
-        <p className="mb-2 font-mono text-xs tracking-widest text-violet uppercase">
-          Process
+    <section id="process" className="relative scroll-mt-20 px-4 py-20 sm:px-6 sm:py-28">
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-hairline to-transparent"
+        aria-hidden="true"
+      />
+
+      <div ref={ref} className="reveal reveal-stagger mx-auto max-w-6xl">
+        <p className="mb-3 text-[11px] tracking-[0.22em] text-violet uppercase sm:text-xs">
+          PROCESS
         </p>
-        <h2 className="mb-10 max-w-xl text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h2 className="mb-10 max-w-xl text-[clamp(1.75rem,4vw,2.75rem)] font-bold tracking-tight text-white sm:mb-12">
           How the work <span className="text-accent">gets done</span>
         </h2>
 
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {siteConfig.processSteps.map((step, index) => (
-            <li
-              key={step.id}
-              className="relative rounded-xl border border-hairline bg-card p-5"
-            >
-              <div className="mb-4 flex items-center justify-between">
-                <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-hairline bg-card-2 text-accent">
-                  {ICONS[step.id]}
-                </span>
-                <span className="font-mono text-[10px] text-muted">
-                  0{index + 1}
-                </span>
-              </div>
-              <h3 className="mb-2 text-lg font-semibold text-white">{step.label}</h3>
-              <p className="text-sm leading-relaxed text-muted">{step.description}</p>
+          {siteConfig.processSteps.map((step) => (
+            <li key={step.id} className="reveal-item">
+              <WindowFrame
+                title={step.file}
+                className="h-full transition duration-300 hover:border-accent/40 hover:shadow-[0_20px_60px_-36px_rgba(93,169,255,0.35)]"
+                bodyClassName="space-y-3 p-4 sm:p-5"
+              >
+                <p className="text-xs text-accent">
+                  <span className="text-muted">$</span> {step.command}
+                </p>
+                <h3 className="text-lg font-semibold tracking-tight text-white">
+                  {step.label}
+                </h3>
+                <p className="font-body text-sm leading-relaxed text-muted">
+                  {step.description}
+                </p>
+                <p className="text-[11px] text-terminal-green">✓ complete</p>
+              </WindowFrame>
             </li>
           ))}
         </ol>

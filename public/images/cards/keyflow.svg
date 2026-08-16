@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="KeyFlow access trigger flow">
+  <defs>
+    <linearGradient id="kf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060F22"/>
+      <stop offset="100%" stop-color="#0A1B36"/>
+    </linearGradient>
+    <marker id="kf-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#5DA9FF"/>
+    </marker>
+  </defs>
+  <rect width="960" height="600" fill="url(#kf-bg)"/>
+  <g fill="none" stroke="#26406B" stroke-width="1" opacity="0.5">
+    <path d="M40 80 H920"/>
+    <path d="M40 200 H920"/>
+    <path d="M40 320 H920"/>
+    <path d="M40 440 H920"/>
+    <path d="M40 560 H920"/>
+    <path d="M160 40 V560"/>
+    <path d="M400 40 V560"/>
+    <path d="M640 40 V560"/>
+    <path d="M800 40 V560"/>
+  </g>
+
+  <!-- key icon node -->
+  <g transform="translate(70 230)">
+    <rect width="180" height="140" rx="16" fill="#0F2547" stroke="#FFB020"/>
+    <circle cx="70" cy="62" r="22" fill="none" stroke="#FFB020" stroke-width="4"/>
+    <circle cx="70" cy="62" r="8" fill="#FFB020"/>
+    <path d="M90 62 H148 V50 H136 V72 H148" fill="none" stroke="#FFB020" stroke-width="4" stroke-linecap="round"/>
+    <text x="90" y="118" text-anchor="middle" fill="#FFB020" font-family="ui-monospace, Consolas, monospace" font-size="12">KEY.INTAKE</text>
+  </g>
+
+  <path d="M250 300 H330" stroke="#5DA9FF" stroke-width="2" marker-end="url(#kf-arrow)"/>
+
+  <g transform="translate(340 210)">
+    <rect width="200" height="180" rx="16" fill="#0F2547" stroke="#5DA9FF"/>
+    <rect x="24" y="28" width="152" height="12" rx="3" fill="#5DA9FF" opacity="0.7"/>
+    <rect x="24" y="52" width="110" height="8" rx="2" fill="#26406B"/>
+    <rect x="24" y="80" width="152" height="36" rx="6" fill="#060F22" stroke="#26406B"/>
+    <text x="100" y="103" text-anchor="middle" fill="#9FB0CC" font-family="ui-monospace, Consolas, monospace" font-size="11">validate access</text>
+    <rect x="24" y="128" width="72" height="24" rx="6" fill="#4ADE80" opacity="0.2" stroke="#4ADE80"/>
+    <text x="60" y="144" text-anchor="middle" fill="#4ADE80" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">ok</text>
+    <rect x="104" y="128" width="72" height="24" rx="6" fill="#FFB020" opacity="0.15" stroke="#FFB020"/>
+    <text x="140" y="144" text-anchor="middle" fill="#FFB020" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">hold</text>
+  </g>
+
+  <path d="M540 300 H620" stroke="#5DA9FF" stroke-width="2" marker-end="url(#kf-arrow)"/>
+
+  <g transform="translate(630 90)">
+    <rect width="260" height="140" rx="16" fill="#0F2547" stroke="#9B8CFF"/>
+    <circle cx="40" cy="48" r="10" fill="#9B8CFF"/>
+    <rect x="64" y="42" width="160" height="10" rx="2" fill="#9B8CFF" opacity="0.7"/>
+    <rect x="64" y="62" width="120" height="8" rx="2" fill="#26406B"/>
+    <text x="24" y="112" fill="#9B8CFF" font-family="ui-monospace, Consolas, monospace" font-size="12">TRIGGER  /  assign</text>
+  </g>
+
+  <path d="M760 230 V270" stroke="#5DA9FF" stroke-width="2" marker-end="url(#kf-arrow)"/>
+
+  <g transform="translate(630 290)">
+    <rect width="260" height="140" rx="16" fill="#0F2547" stroke="#4ADE80"/>
+    <rect x="24" y="28" width="212" height="10" rx="2" fill="#4ADE80" opacity="0.6"/>
+    <rect x="24" y="52" width="160" height="8" rx="2" fill="#26406B"/>
+    <rect x="24" y="80" width="212" height="28" rx="6" fill="#060F22" stroke="#4ADE80" stroke-opacity="0.5"/>
+    <text x="130" y="99" text-anchor="middle" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="12">notify  /  delivered</text>
+  </g>
+
+  <path d="M760 430 V470" stroke="#5DA9FF" stroke-width="2" marker-end="url(#kf-arrow)"/>
+
+  <g transform="translate(70 430)">
+    <rect width="820" height="120" rx="14" fill="#0F2547" stroke="#26406B"/>
+    <text x="28" y="36" fill="#9FB0CC" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">AUDIT LOG</text>
+    <rect x="28" y="52" width="764" height="48" rx="8" fill="#060F22"/>
+    <text x="44" y="82" fill="#4ADE80" font-family="ui-monospace, Consolas, monospace" font-size="13">12:04  key.issued    unit-14   /   confirmed</text>
+  </g>
+</svg>
