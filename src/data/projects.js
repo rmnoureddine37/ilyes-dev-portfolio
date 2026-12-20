@@ -72,11 +72,15 @@ export const projects = [
     oneLiner:
       'Confirm sheet orders, dispatch them to delivery, and track them with the delivery company.',
     cardImage: '/images/cards/ordershub.svg',
+    liveUrl: 'https://ordershub.shop/',
     images: [
       '/images/ordershub-1.png',
-      '/images/ordershub-3.png',
       '/images/ordershub-2.png',
+      '/images/ordershub-3.png',
       '/images/ordershub-4.png',
+      '/images/ordershub-5.png',
+      '/images/ordershub-6.png',
+      '/images/ordershub-7.png',
     ],
     problem:
       'Orders arrived in spreadsheets with no reliable confirmation step. Dispatching to the delivery company was messy, and tracking shipments meant chasing status outside the same workflow. Ops had no single place to confirm, send, and follow an order through delivery.',

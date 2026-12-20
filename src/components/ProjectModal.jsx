@@ -174,15 +174,31 @@ export default function ProjectModal({ project, onClose }) {
                 {project.title}
               </h2>
             </div>
-            <button
-              ref={closeRef}
-              type="button"
-              onClick={onClose}
-              className="rounded border border-hairline bg-card-2 px-2.5 py-1.5 text-xs text-muted transition hover:border-accent/50 hover:text-white"
-              aria-label="Close"
-            >
-              ✕
-            </button>
+            <div className="flex shrink-0 items-center gap-2">
+              {project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Visit ${project.title} live site (opens in new tab)`}
+                  className="hero-cta-primary inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-1.5 text-[10px] font-semibold tracking-[0.14em] text-navy-deep uppercase sm:px-3.5 sm:text-[11px]"
+                >
+                  <span>Live site</span>
+                  <span className="hero-cta-mark" aria-hidden="true">
+                    ↗
+                  </span>
+                </a>
+              ) : null}
+              <button
+                ref={closeRef}
+                type="button"
+                onClick={onClose}
+                className="rounded border border-hairline bg-card-2 px-2.5 py-1.5 text-xs text-muted transition hover:border-accent/50 hover:text-white"
+                aria-label="Close"
+              >
+                ✕
+              </button>
+            </div>
           </div>
 
           <div className="min-h-0 flex-1 space-y-6 overflow-y-auto p-4 sm:p-5">
